@@ -815,29 +815,43 @@ A experiência de identificar que algumas fontes haviam sido incorretamente proc
 
 # 📸 20. Evidências do projeto
 
-Nesta seção são apresentados registros do processo de construção e experimentação realizado no NotebookLM.
+Nesta seção são apresentados registros do processo de construção, experimentação e refinamento realizado no NotebookLM.
 
-## Fontes utilizadas no caderno
+## 📚 Fontes utilizadas no caderno
 
-<!-- Depois do upload da imagem para o repositório, substitua pelo nome correto do arquivo. -->
+As fontes científicas selecionadas foram adicionadas ao NotebookLM para fundamentar as respostas e permitir a comparação entre diferentes abordagens da Epidemiologia Baseada em Esgoto.
 
-```markdown
 ![Fontes utilizadas no NotebookLM](images/fontes-notebooklm.png)
-```
-
-## Comparação LC-MS/MS × LC-HRMS
-
-```markdown
-![Comparação LC-MS/MS e LC-HRMS](images/comparacao-lcms-hrms.png)
-```
-
-## Identificação de limitações metodológicas
-
-```markdown
-![Limitações metodológicas identificadas](images/limitacoes-wbe.png)
-```
 
 ---
+
+## ⚗️ Comparação LC-MS/MS × LC-HRMS
+
+Um dos prompts utilizados buscou comparar as principais características das técnicas LC-MS/MS e LC-HRMS aplicadas ao monitoramento de drogas e Novas Substâncias Psicoativas em águas residuárias.
+
+![Comparação LC-MS/MS e LC-HRMS](images/comparacao-lcms-hrms.png)
+
+---
+
+## ⚠️ Identificação de limitações metodológicas
+
+Também foi solicitado ao NotebookLM que identificasse limitações metodológicas da WBE aplicada ao monitoramento de drogas, relacionando cada problema à etapa em que ocorre, seu impacto sobre os resultados e possíveis estratégias de mitigação.
+
+![Limitações metodológicas identificadas](images/limitacoes-wbe.png)
+
+---
+
+# 📂 21. Estrutura do repositório
+
+```text
+miniguia-wbe-notebooklm/
+│
+├── README.md
+│
+└── images/
+    ├── fontes-notebooklm.png
+    ├── comparacao-lcms-hrms.png
+    └── limitacoes-wbe.png
 
 # 📂 21. Estrutura do repositório
 
