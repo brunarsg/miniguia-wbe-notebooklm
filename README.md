@@ -29,16 +29,16 @@ Construir um material de estudo estruturado sobre **Wastewater-Based Epidemiolog
 
 ## Objetivos específicos
 
-* Compreender os fundamentos da WBE;
-* Identificar os principais biomarcadores utilizados no monitoramento de drogas;
-* Compreender as etapas de coleta e preparo de amostras de águas residuárias;
-* Explorar a aplicação de técnicas como SPE, LC-MS/MS e LC-HRMS;
-* Diferenciar *target analysis*, *suspect screening* e *non-target screening*;
-* Compreender a transformação de dados analíticos em indicadores populacionais;
-* Investigar a aplicação da WBE no monitoramento de drogas clássicas e NPS;
-* Identificar limitações e fontes de incerteza da metodologia;
-* Desenvolver e refinar prompts para estudo científico;
-* Avaliar criticamente as respostas produzidas pela IA.
+- Compreender os fundamentos da WBE;
+- Identificar os principais biomarcadores utilizados no monitoramento de drogas;
+- Compreender as etapas de coleta e preparo de amostras de águas residuárias;
+- Explorar a aplicação de técnicas como SPE, LC-MS/MS e LC-HRMS;
+- Diferenciar *target analysis*, *suspect screening* e *non-target screening*;
+- Compreender a transformação de dados analíticos em indicadores populacionais;
+- Investigar a aplicação da WBE no monitoramento de drogas clássicas e NPS;
+- Identificar limitações e fontes de incerteza da metodologia;
+- Desenvolver e refinar prompts para estudo científico;
+- Avaliar criticamente as respostas produzidas pela IA.
 
 ---
 
@@ -130,7 +130,7 @@ A resposta apresentou corretamente o conceito geral de vigilância por águas re
 
 O conteúdo relacionado ao monitoramento químico de drogas praticamente não apareceu.
 
-Inicialmente, isso poderia ser interpretado apenas como uma consequência de um prompt excessivamente genérico.
+Inicialmente, isso poderia ser interpretado apenas como consequência de um prompt excessivamente genérico.
 
 Entretanto, os testes posteriores revelaram outro problema.
 
@@ -157,16 +157,16 @@ O prompt foi então reformulado para especificar exatamente quais informações 
 
 ### Primeiro resultado
 
-Mesmo com um prompt mais específico, o NotebookLM informou que os documentos disponíveis não continham informações suficientes sobre:
+Mesmo com um prompt mais específico, o NotebookLM informou inicialmente que os documentos disponíveis não continham informações suficientes sobre:
 
-* biomarcadores químicos;
-* preparo de amostras;
-* LC-MS/MS;
-* LC-HRMS;
-* monitoramento de drogas;
-* *target analysis*;
-* *suspect screening*;
-* *non-target screening*.
+- biomarcadores químicos;
+- preparo de amostras;
+- LC-MS/MS;
+- LC-HRMS;
+- monitoramento de drogas;
+- *target analysis*;
+- *suspect screening*;
+- *non-target screening*.
 
 Isso indicou que o problema não estava apenas na formulação do prompt.
 
@@ -232,9 +232,7 @@ Um prompt excelente aplicado sobre uma base documental incompleta continuará pr
 
 ## 🩹 Cicatriz 3 — A recusa em responder também é um resultado útil
 
-Durante o teste sobre LC-MS/MS e LC-HRMS, antes da correção das fontes, o NotebookLM respondeu que:
-
-> não era possível realizar a comparação solicitada com base exclusivamente nos documentos disponíveis.
+Durante o teste sobre LC-MS/MS e LC-HRMS, antes da correção das fontes, o NotebookLM respondeu que não era possível realizar a comparação solicitada com base exclusivamente nos documentos disponíveis.
 
 Embora inicialmente parecesse uma falha, essa resposta demonstrou um comportamento importante: **não preencher automaticamente uma lacuna documental com informações externas**.
 
@@ -278,35 +276,35 @@ A diferença entre as respostas foi evidente.
 
 O NotebookLM indicava ausência de informações sobre:
 
-* drogas;
-* biomarcadores químicos;
-* SPE;
-* LC-MS/MS;
-* LC-HRMS;
-* NPS;
-* *suspect screening*;
-* *non-target screening*.
+- drogas;
+- biomarcadores químicos;
+- SPE;
+- LC-MS/MS;
+- LC-HRMS;
+- NPS;
+- *suspect screening*;
+- *non-target screening*.
 
 ### ✅ Depois
 
 Após corrigir as fontes, a ferramenta passou a recuperar informações sobre:
 
-* cocaína e benzoilecgonina;
-* THC-COOH;
-* estabilidade de biomarcadores;
-* SPE;
-* injeção direta;
-* LC-MS/MS;
-* triplo quadrupolo e MRM;
-* LC-HRMS;
-* Orbitrap e Q-TOF;
-* *target analysis*;
-* *suspect screening*;
-* *non-target screening*;
-* fatores de correção metabólica;
-* normalização populacional;
-* efeito de matriz;
-* NPS.
+- cocaína e benzoilecgonina;
+- THC-COOH;
+- estabilidade de biomarcadores;
+- SPE;
+- injeção direta;
+- LC-MS/MS;
+- triplo quadrupolo e MRM;
+- LC-HRMS;
+- Orbitrap e Q-TOF;
+- *target analysis*;
+- *suspect screening*;
+- *non-target screening*;
+- fatores de correção metabólica;
+- normalização populacional;
+- efeito de matriz;
+- NPS.
 
 Essa comparação mostrou, na prática, o impacto da **curadoria e validação das fontes** sobre a qualidade das respostas produzidas por IA.
 
@@ -320,10 +318,10 @@ Após a correção das fontes, foi utilizado o seguinte prompt:
 >
 > Organize a resposta em uma tabela contendo:
 >
-> * tema;
-> * consenso entre as fontes;
-> * diferenças encontradas;
-> * referências utilizadas.
+> - tema;
+> - consenso entre as fontes;
+> - diferenças encontradas;
+> - referências utilizadas.
 >
 > Não faça apenas resumos individuais dos artigos. Faça uma análise cruzada das fontes e utilize exclusivamente os documentos fornecidos.
 
@@ -331,12 +329,12 @@ Após a correção das fontes, foi utilizado o seguinte prompt:
 
 A análise permitiu comparar:
 
-* SPE versus injeção direta;
-* triplo quadrupolo versus HRMS;
-* fatores de correção metabólica;
-* estabilidade dos biomarcadores;
-* consumo versus descarte direto;
-* monitoramento químico versus vigilância de patógenos.
+- SPE versus injeção direta;
+- triplo quadrupolo versus HRMS;
+- fatores de correção metabólica;
+- estabilidade dos biomarcadores;
+- consumo versus descarte direto;
+- monitoramento químico versus vigilância de patógenos.
 
 Esse teste demonstrou como a IA pode ser utilizada não apenas para resumir documentos, mas para **estabelecer relações entre diferentes fontes**.
 
@@ -350,22 +348,22 @@ Outro prompt utilizado foi:
 >
 > Para cada limitação, explique:
 >
-> * em qual etapa do estudo ocorre;
-> * como pode afetar os resultados;
-> * estratégias para minimizar o problema;
-> * qual fonte sustenta a informação.
+> - em qual etapa do estudo ocorre;
+> - como pode afetar os resultados;
+> - estratégias para minimizar o problema;
+> - qual fonte sustenta a informação.
 >
 > Utilize exclusivamente as fontes fornecidas e não inclua limitações que não estejam explicitamente ou claramente sustentadas pelos documentos.
 
 ### Limitações identificadas
 
-| Limitação                       | Possível consequência                            |
-| ------------------------------- | ------------------------------------------------ |
-| Instabilidade dos biomarcadores | Subestimação das concentrações e do consumo      |
-| Efeito de matriz                | Supressão ou aumento da resposta instrumental    |
-| Incerteza populacional          | Erros na normalização dos indicadores            |
-| Fatores de correção metabólica  | Incerteza na conversão de biomarcador em consumo |
-| Despejo direto de drogas        | Falsos picos de consumo                          |
+| Limitação | Possível consequência |
+|---|---|
+| Instabilidade dos biomarcadores | Subestimação das concentrações e do consumo |
+| Efeito de matriz | Supressão ou aumento da resposta instrumental |
+| Incerteza populacional | Erros na normalização dos indicadores |
+| Fatores de correção metabólica | Incerteza na conversão de biomarcador em consumo |
+| Despejo direto de drogas | Falsos picos de consumo |
 
 Esse tipo de prompt mostrou-se especialmente útil porque exige que a IA estabeleça uma relação entre **problema → consequência → estratégia de mitigação → evidência**.
 
@@ -381,17 +379,17 @@ Um dos testes finais foi direcionado à comparação entre duas importantes estr
 >
 > Considere:
 >
-> * finalidade da técnica;
-> * sensibilidade;
-> * seletividade;
-> * capacidade de quantificação;
-> * capacidade de identificação;
-> * necessidade de padrões analíticos;
-> * aplicação em target analysis;
-> * aplicação em suspect screening;
-> * aplicação em non-target screening;
-> * principais vantagens;
-> * principais limitações.
+> - finalidade da técnica;
+> - sensibilidade;
+> - seletividade;
+> - capacidade de quantificação;
+> - capacidade de identificação;
+> - necessidade de padrões analíticos;
+> - aplicação em target analysis;
+> - aplicação em suspect screening;
+> - aplicação em non-target screening;
+> - principais vantagens;
+> - principais limitações.
 >
 > Apresente a resposta em uma tabela comparativa.
 >
@@ -399,18 +397,18 @@ Um dos testes finais foi direcionado à comparação entre duas importantes estr
 
 ### Síntese do resultado
 
-| Característica                  | LC-MS/MS                                 | LC-HRMS                                   |
-| ------------------------------- | ---------------------------------------- | ----------------------------------------- |
-| Principal finalidade            | Quantificação direcionada                | Triagem e identificação                   |
-| Análise de compostos conhecidos | Excelente                                | Excelente                                 |
-| Quantificação                   | Principal aplicação                      | Possível                                  |
-| Target analysis                 | Amplamente utilizada                     | Aplicável                                 |
-| Suspect screening               | Limitada                                 | Altamente aplicável                       |
-| Non-target screening            | Muito limitada                           | Principal vantagem                        |
-| Padrões analíticos              | Necessários para quantificação/validação | Nem sempre necessários na triagem inicial |
-| Dados retrospectivos            | Limitados ao método adquirido            | Grande potencial                          |
-| Complexidade dos dados          | Menor                                    | Maior                                     |
-| Aplicação em NPS emergentes     | Limitada ao painel definido              | Elevado potencial                         |
+| Característica | LC-MS/MS | LC-HRMS |
+|---|---|---|
+| Principal finalidade | Quantificação direcionada | Triagem e identificação |
+| Análise de compostos conhecidos | Excelente | Excelente |
+| Quantificação | Principal aplicação | Possível |
+| *Target analysis* | Amplamente utilizada | Aplicável |
+| *Suspect screening* | Limitada | Altamente aplicável |
+| *Non-target screening* | Muito limitada | Principal vantagem |
+| Padrões analíticos | Necessários para quantificação/validação | Nem sempre necessários na triagem inicial |
+| Dados retrospectivos | Limitados ao método adquirido | Grande potencial |
+| Complexidade dos dados | Menor | Maior |
+| Aplicação em NPS emergentes | Limitada ao painel definido | Elevado potencial |
 
 ### Aprendizado
 
@@ -468,12 +466,12 @@ Um biomarcador adequado deve apresentar características que permitam relacionar
 
 Alguns aspectos importantes são:
 
-* especificidade;
-* estabilidade;
-* metabolismo;
-* taxa de excreção;
-* comportamento na rede de esgoto;
-* possibilidade de determinação analítica.
+- especificidade;
+- estabilidade;
+- metabolismo;
+- taxa de excreção;
+- comportamento na rede de esgoto;
+- possibilidade de determinação analítica.
 
 Um exemplo clássico é a utilização da **benzoilecgonina**, metabólito da cocaína, como biomarcador em estudos de WBE.
 
@@ -485,12 +483,12 @@ A estratégia de amostragem influencia diretamente a representatividade dos resu
 
 A coleta pode considerar:
 
-* localização do ponto;
-* período amostrado;
-* vazão;
-* conservação;
-* frequência de coleta;
-* estabilidade dos compostos.
+- localização do ponto;
+- período amostrado;
+- vazão;
+- conservação;
+- frequência de coleta;
+- estabilidade dos compostos.
 
 Amostras compostas ao longo de determinado período podem representar melhor as variações que ocorrem durante o dia.
 
@@ -502,12 +500,12 @@ Amostras compostas ao longo de determinado período podem representar melhor as 
 
 O preparo pode envolver:
 
-* filtração;
-* centrifugação;
-* extração;
-* limpeza;
-* pré-concentração;
-* reconstituição.
+- filtração;
+- centrifugação;
+- extração;
+- limpeza;
+- pré-concentração;
+- reconstituição.
 
 Uma das estratégias mais utilizadas é a **Extração em Fase Sólida (SPE)**.
 
@@ -523,10 +521,10 @@ Sistemas de triplo quadrupolo podem utilizar **Multiple Reaction Monitoring (MRM
 
 ### Pontos fortes
 
-* elevada sensibilidade;
-* elevada seletividade;
-* excelente desempenho quantitativo;
-* adequada para painéis previamente definidos.
+- elevada sensibilidade;
+- elevada seletividade;
+- excelente desempenho quantitativo;
+- adequada para painéis previamente definidos.
 
 ### Limitação principal
 
@@ -542,11 +540,11 @@ Equipamentos como **Orbitrap** e **Q-TOF** são utilizados nesse contexto.
 
 É particularmente útil para:
 
-* *target analysis*;
-* *suspect screening*;
-* investigação de NPS;
-* análise retrospectiva;
-* estratégias *non-target*.
+- *target analysis*;
+- *suspect screening*;
+- investigação de NPS;
+- análise retrospectiva;
+- estratégias *non-target*.
 
 ---
 
@@ -556,10 +554,10 @@ Na análise direcionada, os compostos de interesse são definidos previamente.
 
 Geralmente envolve:
 
-* padrões analíticos;
-* método previamente otimizado;
-* critérios definidos de identificação;
-* possibilidade de quantificação.
+- padrões analíticos;
+- método previamente otimizado;
+- critérios definidos de identificação;
+- possibilidade de quantificação.
 
 ---
 
@@ -569,11 +567,11 @@ No *suspect screening*, existe uma lista de substâncias de interesse, mas padr�
 
 Podem ser utilizadas informações como:
 
-* massa exata;
-* fórmula molecular;
-* padrão isotópico;
-* fragmentação;
-* bibliotecas espectrais.
+- massa exata;
+- fórmula molecular;
+- padrão isotópico;
+- fragmentação;
+- bibliotecas espectrais.
 
 ---
 
@@ -593,21 +591,21 @@ A WBE pode ser utilizada para acompanhar tendências populacionais relacionadas 
 
 Entre os compostos frequentemente investigados estão:
 
-* cocaína e seus metabólitos;
-* anfetaminas;
-* metanfetamina;
-* MDMA;
-* opioides;
-* canabinoides e seus biomarcadores;
-* novas substâncias psicoativas.
+- cocaína e seus metabólitos;
+- anfetaminas;
+- metanfetamina;
+- MDMA;
+- opioides;
+- canabinoides e seus biomarcadores;
+- novas substâncias psicoativas.
 
 Os resultados podem ser avaliados temporalmente e espacialmente, permitindo investigar mudanças relacionadas a:
 
-* dias da semana;
-* períodos específicos;
-* eventos;
-* diferentes regiões;
-* tendências emergentes.
+- dias da semana;
+- períodos específicos;
+- eventos;
+- diferentes regiões;
+- tendências emergentes.
 
 ---
 
@@ -617,12 +615,12 @@ As **New Psychoactive Substances (NPS)** representam um desafio importante para 
 
 Algumas dificuldades incluem:
 
-* surgimento rápido de novas moléculas;
-* ausência de padrões analíticos;
-* informações toxicológicas limitadas;
-* metabolismo pouco conhecido;
-* concentrações reduzidas;
-* substituição rápida de uma substância por outra.
+- surgimento rápido de novas moléculas;
+- ausência de padrões analíticos;
+- informações toxicológicas limitadas;
+- metabolismo pouco conhecido;
+- concentrações reduzidas;
+- substituição rápida de uma substância por outra.
 
 Por isso, técnicas de alta resolução associadas a estratégias de *suspect* e *non-target screening* podem ser particularmente relevantes.
 
@@ -640,11 +638,11 @@ Posteriormente, pode ser realizada normalização pelo tamanho da população at
 
 Quando o objetivo é estimar o consumo da substância original a partir de um metabólito, outros fatores precisam ser considerados, incluindo:
 
-* metabolismo;
-* fração excretada;
-* relação entre biomarcador e droga original;
-* estabilidade;
-* incertezas associadas.
+- metabolismo;
+- fração excretada;
+- relação entre biomarcador e droga original;
+- estabilidade;
+- incertezas associadas.
 
 ---
 
@@ -680,30 +678,30 @@ A presença de uma droga no esgoto nem sempre significa que ela foi consumida. D
 
 # 📘 15. Glossário
 
-| Termo                    | Definição                                                                              |
-| ------------------------ | -------------------------------------------------------------------------------------- |
-| **WBE**                  | Wastewater-Based Epidemiology                                                          |
-| **WES**                  | Wastewater and Environmental Surveillance                                              |
-| **NPS**                  | New Psychoactive Substances                                                            |
-| **Biomarcador**          | Composto utilizado como indicador de determinado processo, consumo ou exposição        |
-| **Metabólito**           | Produto resultante da transformação de uma substância no organismo                     |
-| **Afluente**             | Esgoto que entra em uma estação de tratamento                                          |
-| **SPE**                  | Solid Phase Extraction                                                                 |
-| **LC**                   | Liquid Chromatography                                                                  |
-| **MS**                   | Mass Spectrometry                                                                      |
-| **LC-MS/MS**             | Cromatografia Líquida acoplada à Espectrometria de Massas em Tandem                    |
-| **LC-HRMS**              | Cromatografia Líquida acoplada à Espectrometria de Massas de Alta Resolução            |
-| **MRM**                  | Multiple Reaction Monitoring                                                           |
-| **QqQ**                  | Triplo quadrupolo                                                                      |
-| **Orbitrap**             | Analisador de massas de alta resolução                                                 |
-| **Q-TOF**                | Quadrupole Time-of-Flight                                                              |
-| **Target analysis**      | Análise de compostos previamente definidos                                             |
-| **Suspect screening**    | Busca de substâncias pertencentes a uma lista de suspeitos                             |
-| **Non-target screening** | Investigação ampla sem uma lista restrita de alvos                                     |
-| **LOD**                  | Limite de Detecção                                                                     |
-| **LOQ**                  | Limite de Quantificação                                                                |
-| **Efeito de matriz**     | Alteração da resposta analítica provocada por componentes da amostra                   |
-| **Dumping**              | Entrada direta de substâncias no esgoto sem necessariamente resultar de consumo humano |
+| Termo | Definição |
+|---|---|
+| **WBE** | Wastewater-Based Epidemiology |
+| **WES** | Wastewater and Environmental Surveillance |
+| **NPS** | New Psychoactive Substances |
+| **Biomarcador** | Composto utilizado como indicador de determinado processo, consumo ou exposição |
+| **Metabólito** | Produto resultante da transformação de uma substância no organismo |
+| **Afluente** | Esgoto que entra em uma estação de tratamento |
+| **SPE** | Solid Phase Extraction |
+| **LC** | Liquid Chromatography |
+| **MS** | Mass Spectrometry |
+| **LC-MS/MS** | Cromatografia Líquida acoplada à Espectrometria de Massas em Tandem |
+| **LC-HRMS** | Cromatografia Líquida acoplada à Espectrometria de Massas de Alta Resolução |
+| **MRM** | Multiple Reaction Monitoring |
+| **QqQ** | Triplo quadrupolo |
+| **Orbitrap** | Analisador de massas de alta resolução |
+| **Q-TOF** | Quadrupole Time-of-Flight |
+| **Target analysis** | Análise de compostos previamente definidos |
+| **Suspect screening** | Busca de substâncias pertencentes a uma lista de suspeitos |
+| **Non-target screening** | Investigação ampla sem uma lista restrita de alvos |
+| **LOD** | Limite de Detecção |
+| **LOQ** | Limite de Quantificação |
+| **Efeito de matriz** | Alteração da resposta analítica provocada por componentes da amostra |
+| **Dumping** | Entrada direta de substâncias no esgoto sem necessariamente resultar de consumo humano |
 
 ---
 
@@ -783,14 +781,14 @@ O NotebookLM mostrou-se uma ferramenta útil para transformar um conjunto de doc
 
 Ao longo do projeto, a ferramenta foi utilizada para:
 
-* resumir;
-* comparar;
-* questionar;
-* organizar;
-* identificar limitações;
-* encontrar lacunas;
-* relacionar conceitos;
-* apoiar revisões.
+- resumir;
+- comparar;
+- questionar;
+- organizar;
+- identificar limitações;
+- encontrar lacunas;
+- relacionar conceitos;
+- apoiar revisões.
 
 O principal aprendizado, entretanto, não foi simplesmente obter respostas sobre WBE.
 
@@ -804,12 +802,12 @@ A experiência de identificar que algumas fontes haviam sido incorretamente proc
 
 # 🛠️ 19. Tecnologias utilizadas
 
-* 🧠 **NotebookLM**
-* 🤖 **Inteligência Artificial Generativa**
-* ✍️ **Engenharia de Prompts**
-* 🔬 **Literatura científica**
-* 🐙 **GitHub**
-* 📝 **Markdown**
+- 🧠 **NotebookLM**
+- 🤖 **Inteligência Artificial Generativa**
+- ✍️ **Engenharia de Prompts**
+- 🔬 **Literatura científica**
+- 🐙 **GitHub**
+- 📝 **Markdown**
 
 ---
 
@@ -817,27 +815,29 @@ A experiência de identificar que algumas fontes haviam sido incorretamente proc
 
 Nesta seção são apresentados registros do processo de construção, experimentação e refinamento realizado no NotebookLM.
 
-## 📚 Fontes utilizadas no caderno
+## 📚 Registros do caderno temático no NotebookLM
 
-As fontes científicas selecionadas foram adicionadas ao NotebookLM para fundamentar as respostas e permitir a comparação entre diferentes abordagens da Epidemiologia Baseada em Esgoto.
+As capturas abaixo documentam a seleção das fontes, a interação com o NotebookLM, os testes de prompts e os resultados obtidos durante o desenvolvimento do projeto.
 
-![Fontes utilizadas no NotebookLM](images/fontes-notebooklm.png)
+### Evidência 1
 
----
+![Evidência 1 do projeto](images/Screenshot%202026-08-19%20205737.png)
 
-## ⚗️ Comparação LC-MS/MS × LC-HRMS
+### Evidência 2
 
-Um dos prompts utilizados buscou comparar as principais características das técnicas LC-MS/MS e LC-HRMS aplicadas ao monitoramento de drogas e Novas Substâncias Psicoativas em águas residuárias.
+![Evidência 2 do projeto](images/Screenshot%202026-08-19%20205751.png)
 
-![Comparação LC-MS/MS e LC-HRMS](images/comparacao-lcms-hrms.png)
+### Evidência 3
 
----
+![Evidência 3 do projeto](images/Screenshot%202026-08-19%20205810.png)
 
-## ⚠️ Identificação de limitações metodológicas
+### Evidência 4
 
-Também foi solicitado ao NotebookLM que identificasse limitações metodológicas da WBE aplicada ao monitoramento de drogas, relacionando cada problema à etapa em que ocorre, seu impacto sobre os resultados e possíveis estratégias de mitigação.
+![Evidência 4 do projeto](images/Screenshot%202026-08-19%20205914.png)
 
-![Limitações metodológicas identificadas](images/limitacoes-wbe.png)
+### Evidência 5
+
+![Evidência 5 do projeto](images/Screenshot%202026-08-19%20210125.png)
 
 ---
 
@@ -849,41 +849,32 @@ miniguia-wbe-notebooklm/
 ├── README.md
 │
 └── images/
-    ├── fontes-notebooklm.png
-    ├── comparacao-lcms-hrms.png
-    └── limitacoes-wbe.png
-
-# 📂 21. Estrutura do repositório
-
-```text
-miniguia-wbe-notebooklm/
-│
-├── README.md
-│
-└── images/
-    ├── fontes-notebooklm.png
-    ├── comparacao-lcms-hrms.png
-    └── limitacoes-wbe.png
+    ├── .gitkeep
+    ├── Screenshot 2026-08-19 205737.png
+    ├── Screenshot 2026-08-19 205751.png
+    ├── Screenshot 2026-08-19 205810.png
+    ├── Screenshot 2026-08-19 205914.png
+    └── Screenshot 2026-08-19 210125.png
 ```
 
 ---
 
 # ✅ 22. Requisitos do desafio
 
-* [x] Contexto e objetivos
-* [x] Definição do tema de estudo
-* [x] Curadoria de 3 a 5 fontes
-* [x] Utilização do NotebookLM
-* [x] Engenharia de prompts
-* [x] Variações e refinamento dos prompts
-* [x] Registro das dificuldades encontradas
-* [x] Troubleshooting
-* [x] Resumos estruturados
-* [x] Glossário
-* [x] Prompts reutilizáveis
-* [x] Miniguia de estudo
-* [x] Reflexão sobre o uso crítico da IA
-* [ ] Adicionar capturas de tela ao repositório
+- [x] Contexto e objetivos
+- [x] Definição do tema de estudo
+- [x] Curadoria de 3 a 5 fontes
+- [x] Utilização do NotebookLM
+- [x] Engenharia de prompts
+- [x] Variações e refinamento dos prompts
+- [x] Registro das dificuldades encontradas
+- [x] Troubleshooting
+- [x] Resumos estruturados
+- [x] Glossário
+- [x] Prompts reutilizáveis
+- [x] Miniguia de estudo
+- [x] Reflexão sobre o uso crítico da IA
+- [x] Capturas de tela e evidências do processo
 
 ---
 
@@ -891,7 +882,7 @@ miniguia-wbe-notebooklm/
 
 **Bruna Ramos de Souza Gomes**
 
-Projeto desenvolvido como parte de um desafio de projeto da **DIO**, utilizando o NotebookLM como ferramenta de aprendizagem ativa e organização do conhecimento.
+Projeto desenvolvido como parte de um desafio de projeto da **DIO**, utilizando o NotebookLM como ferramenta de aprendizagem ativa, curadoria de fontes e organização do conhecimento.
 
 ---
 
